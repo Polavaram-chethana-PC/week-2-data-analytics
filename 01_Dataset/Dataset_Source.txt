@@ -1,0 +1,4 @@
+Dataset: Retail Diwali Sales Data
+Original file: Retail_Diwali_Sales_Data.csv (saved as Raw_Dataset.csv)
+Rows: 11,251  Columns: 15  Encoding: Latin-1
+Source link: [add link]
